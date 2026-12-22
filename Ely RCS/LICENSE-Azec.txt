@@ -1,0 +1,25 @@
+Azec license
+
+Copyright (c) 2026 The Azec authors
+
+Permission is granted, free of charge, to anyone who receives a copy of this
+software and its source code to use, copy, modify, merge, publish, distribute,
+and redistribute it, in original or modified form, for any purpose, subject to
+the single condition below.
+
+    You may not sell the software. Nobody may charge money for Azec itself,
+    its source code, or a modified version of either, and nobody may package
+    it as part of a product or service that is sold. Distributing it free of
+    charge, with or without attribution, is always allowed.
+
+This condition covers the Azec application and the in-house driver projects in
+the drivers/ folder. Third-party components keep their own licenses and
+notices; see the licenses/ folder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
